@@ -12,27 +12,27 @@ To upload content from a local file. Usually used to populate the database for t
 
 `/api/import/{language}/{format}?replace=[true|false]&token=[xxx]`
 
-`language`: the [language code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#languages)
-`format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
-`replace`: true to override the existing translations in the database, false otherwise
-`token`: the API token
-The body of the request must contain the content of the file to be uploaded.
+* `language`: the [language code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#languages)
+* `format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
+* `replace`: true to override the existing translations in the database, false otherwise
+* `token`: the API token
+* The body of the request must contain the content of the file to be uploaded.
 
 ### Export
 To download a localization file in a particular format for a specific language.
 
 `/api/export/{language}/{format}?token=[xxx]`
 
-`language`: the [language code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#languages)
-`format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
-`token`: the API token
+* `language`: the [language code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#languages)
+* `format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
+* `token`: the API token
 
 ### Backup
 Used to perform a backup of the full database. The file will be stored in the **Cloud Storage for Firebase**. The name of the file will be a string representing the given date in the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format according to universal time.
 
 `/api/backup?token=[xxx]`
 
-`token`: the API token
+* `token`: the API token
 
 ## Parameters
 
@@ -55,3 +55,4 @@ For example:
 * `yaml`
 
 ##### API token
+The API token can be found in the profile dialog in the **Overview** screen or directly in the database in: `/api/token`
