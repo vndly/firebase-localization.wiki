@@ -1,4 +1,8 @@
-Checkout the project source code from `git@github.com:mauriciotogneri/firebase-localization.git`
+Checkout the project source code from:
+
+`git@github.com:mauriciotogneri/firebase-localization.git`
+
+
 * Login into Firebase: `firebase login`
 * Deploy: `firebase deploy`
 
