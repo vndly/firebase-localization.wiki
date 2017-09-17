@@ -1,5 +1,10 @@
-The backend exposes some end points in order to peform operations outside of the web tool. All the end points require the **API token** as a query parameter.
+The backend exposes some end points in order to perform operations outside of the web tool:
 
+* [Import]()
+* [Export]()
+* [Backup]()
+
+All the end points require the **API token** as a query parameter.
 The base URL for all end points is: `https://<PROJECT_ID>.firebaseapp.com`
 
 ### Import
