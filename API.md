@@ -7,6 +7,7 @@ To upload content from a local file. Usually used to populate the database for t
 
 `/api/import/{language}/{format}?replace=[true|false]&token=[xxx]`
 
+`replace`: true to override the existing translations in the database, false otherwise
 The body of the request must contain the content of the file to be uploaded.
 
 ### Export
