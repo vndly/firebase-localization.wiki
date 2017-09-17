@@ -1,3 +1,10 @@
+Checkout the project source code from `git@github.com:mauriciotogneri/firebase-localization.git`
+* Login into Firebase: `firebase login`
+* Deploy: `firebase deploy`
+
+
+For the following steps, we will use the **Project ID** obtained from the previous chapter. We will refer to ti as: `<PROJECT_ID>`
+
 ### General
 Create the file `.firebaserc` in the root of the project with the following format:
 
@@ -32,3 +39,5 @@ module.exports = {
 	storageBucket: ''
 }
 ```
+
+The tool is now accessible on: `https://<PROJECT_ID>.firebaseapp.com`
