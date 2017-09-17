@@ -34,6 +34,10 @@ Used to perform a backup of the full database. The file will be stored in the **
 
 * `token`: the API token
 
+You can access the backups from the **Firebase** web console under the tab **Storage**:
+
+![](https://i.imgur.com/OxiphF4.png)
+
 ## Parameters
 
 ##### Languages
