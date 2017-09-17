@@ -1,1 +1,1 @@
-[Demo](https://twitter.com/mauriciotogneri) | [mauricio.togneri@gmail.com](mailto:mauricio.togneri@gmail.com)
+[Demo](https://github.com/mauriciotogneri/firebase-localization/wiki/Demo) | [Installation](https://github.com/mauriciotogneri/firebase-localization/wiki/Installation)
