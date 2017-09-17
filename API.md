@@ -1,16 +1,18 @@
 The backend exposes some end points in order to peform operations outside of the web tool. All the end points require the **API token** as a query parameter.
 
+The base URL for all end points is: `https://<PROJECT_ID>.firebaseapp.com`
+
 ### Import
 To upload content from a local file. Usually used to populate the database for the first time.
 
-`https://<PROJECT_ID>.firebaseapp.com/api/import/{language}/{format}?replace=[true|false]&token=[xxx]`
+`/api/import/{language}/{format}?replace=[true|false]&token=[xxx]`
 
 The body of the request must contain the content of the file to be uploaded.
 
 ### Export
 To download a localization file in a particular format for a specific language.
 
-`https://<PROJECT_ID>.firebaseapp.com/api/export/{language}/{format}?token=[xxx]`
+`/api/export/{language}/{format}?token=[xxx]`
 
 #### Languages
 Languages are described using:
@@ -34,4 +36,4 @@ For example:
 ### Backup
 Used to perform a backup of the full database. The file will be stored in the **Cloud Storage for Firebase**. The name of the file will be a string representing the given date in the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format according to universal time.
 
-`https://<PROJECT_ID>.firebaseapp.com/api/backup?token=[xxx]`
+`/api/backup?token=[xxx]`
