@@ -7,6 +7,7 @@ The backend exposes some end points in order to perform operations outside of th
 All the end points require the **API token** as a query parameter.
 The base URL for all end points is: `https://<PROJECT_ID>.firebaseapp.com`
 
+How to get the **Project ID** [here](https://github.com/mauriciotogneri/firebase-localization/wiki/Setting-up-Firebase#project-id).
 ### Import
 To upload content from a local file. Usually used to populate the database for the first time.
 
