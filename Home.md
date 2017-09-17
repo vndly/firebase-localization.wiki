@@ -5,5 +5,5 @@
 * [Installation](https://github.com/mauriciotogneri/firebase-localization/wiki/Installation)
    * [Requisites](https://github.com/mauriciotogneri/firebase-localization/wiki/Requisites)
    * [Setting up Firebase](https://github.com/mauriciotogneri/firebase-localization/wiki/Setting-up-Firebase)
-* [Text formatting](https://github.com/mauriciotogneri/firebase-localization/wiki/Text-formatting)
+* [Translation rules](https://github.com/mauriciotogneri/firebase-localization/wiki/Translation-rules)
 * [API](https://github.com/mauriciotogneri/firebase-localization/wiki/API)
