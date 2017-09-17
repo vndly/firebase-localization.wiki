@@ -39,6 +39,8 @@ You can access the backups from the **Firebase** web console under the tab **Sto
 
 ![](https://i.imgur.com/Vm3sKVv.png)
 
+You can activate a cron job that calls this end point periodically in order to create backups automatically.
+
 ## Parameters
 
 ##### Languages
