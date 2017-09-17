@@ -3,7 +3,7 @@ Checkout the project source code from:
 
 `git@github.com:mauriciotogneri/firebase-localization.git`
 
-Then, open a terminal and go to the folder where you checked out the project. Login into Firebase running the following command: `firebase login`
+Then, open a terminal and go to the folder where you checked out the project. Login into **Firebase** running the following command: `firebase login`
 
 For the following steps, we will use the **Project ID** obtained from the previous chapter. We will refer to it as: `<PROJECT_ID>`
 
