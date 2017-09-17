@@ -26,8 +26,7 @@ For example:
 * `es_ES`: Spanish, Spain
 * `fr_CA`: French, Canada
 
-#### Available Formats
-
+#### Formats
 * `android` ([docs](https://developer.android.com/guide/topics/resources/string-resource.html))
 * `ios` ([docs](https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/MaintaingYourOwnStringsFiles/MaintaingYourOwnStringsFiles.html))
 * `xliff` 1.2 ([docs](https://en.wikipedia.org/wiki/XLIFF))
