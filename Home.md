@@ -1,0 +1,1 @@
+**Firebase Localization** is a web based localization management tool specially design for mobile and web projects.
