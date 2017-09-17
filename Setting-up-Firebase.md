@@ -6,7 +6,7 @@ After logging in, you should see the overview screen:
 
 ![](https://i.imgur.com/bFLSKZO.png)
 
-On the top-right corner, next to "Overview", there is a cog icon, click on it to open the project settings.
+On the top-right corner, next to **Overview**, there is a cog icon, click on it to open the project settings.
 
 ![](https://i.imgur.com/5colOKj.png)
 
