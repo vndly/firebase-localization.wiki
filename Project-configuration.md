@@ -39,6 +39,10 @@ You can get the configuration value in your **Firebase** web console. From the *
 
 ![](https://i.imgur.com/0LVbSPk.png)
 
+You will see a dialog with some *Javascript* code but **you only have to copy the content of the object**:
+
+![](https://i.imgur.com/K4gBRHo.png)
+
 #### Backend
 Create the file `functions/config.js` with the following format:
 
