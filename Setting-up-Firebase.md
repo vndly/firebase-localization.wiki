@@ -10,7 +10,7 @@ On the top-right corner, next to **Overview**, there is a cog icon, click on it 
 
 ![](https://i.imgur.com/5colOKj.png)
 
-Next, on the left navigation bar, click on **Database**. You will see the database editor:
+Next, on the left navigation bar, click on **Database** to open the database editor:
 
 ![](https://i.imgur.com/56UVI5o.png)
 
