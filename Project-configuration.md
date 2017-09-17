@@ -35,6 +35,10 @@ const FIREBASE_CONFIG = {
 }
 ```
 
+You can get the configuration value in your **Firebase** web console. From the **Overview**, click on *Add Firebase to your web app*:
+
+![](https://i.imgur.com/0LVbSPk.png)
+
 #### Backend
 Create the file `functions/config.js` with the following format:
 
