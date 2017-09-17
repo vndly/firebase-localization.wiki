@@ -14,8 +14,15 @@ Next, on the left navigation bar, click on **Database**. You will see the databa
 
 ![](https://i.imgur.com/56UVI5o.png)
 
-2. Checkout the project source code: `git@github.com:mauriciotogneri/firebase-localization.git`
-2. Login into Firebase: `firebase login`
+On the root of the database, click on the **+** button:
 
-4. Deploy: `firebase deploy`
-5. :boom: Boom, the tool is ready! `https://<PROJECT_ID>.firebaseapp.com`
+![](https://i.imgur.com/l3EGy2M.png)
+
+Then add the following child as describe in the following image:
+
+
+
+* Checkout the project source code: `git@github.com:mauriciotogneri/firebase-localization.git`
+* Login into Firebase: `firebase login`
+* Deploy: `firebase deploy`
+* :boom: Boom, the tool is ready! `https://<PROJECT_ID>.firebaseapp.com`
