@@ -10,7 +10,7 @@ The base URL for all end points is: `https://<PROJECT_ID>.firebaseapp.com`
 ### Import
 To upload content from a local file. Usually used to populate the database for the first time.
 
-`/api/import/{language}/{format}?replace=[true|false]&token=[xxx]`
+`PUT /api/import/{language}/{format}?replace=[true|false]&token=[xxx]`
 
 * `language`: the [language code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#languages)
 * `format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
@@ -21,7 +21,7 @@ To upload content from a local file. Usually used to populate the database for t
 ### Export
 To download a localization file in a particular format for a specific language.
 
-`/api/export/{language}/{format}?token=[xxx]`
+`GET /api/export/{language}/{format}?token=[xxx]`
 
 * `language`: the [language code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#languages)
 * `format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
@@ -30,7 +30,7 @@ To download a localization file in a particular format for a specific language.
 ### Backup
 Used to perform a backup of the full database. The file will be stored in the **Cloud Storage for Firebase**. The name of the file will be a string representing the given date in the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format according to universal time.
 
-`/api/backup?token=[xxx]`
+`POST /api/backup?token=[xxx]`
 
 * `token`: the API token
 
