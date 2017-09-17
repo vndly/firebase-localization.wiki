@@ -1,3 +1,4 @@
+## Project checkout
 Checkout the project source code from:
 
 `git@github.com:mauriciotogneri/firebase-localization.git`
@@ -6,7 +7,7 @@ Then, open a terminal and go to the folder where yo checked out the project. Log
 
 For the following steps, we will use the **Project ID** obtained from the previous chapter. We will refer to it as: `<PROJECT_ID>`
 
-### Configuration files
+## Configuration files
 
 #### General
 Create the file `.firebaserc` in the root of the project with the following format:
@@ -43,7 +44,10 @@ module.exports = {
 }
 ```
 
-Deploy: `firebase deploy`
+## Deploy
+Run: `npm install`
 
+
+Deploy: `firebase deploy`
 
 The tool is now accessible on: `https://<PROJECT_ID>.firebaseapp.com`
