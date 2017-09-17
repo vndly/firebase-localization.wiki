@@ -48,7 +48,7 @@ module.exports = {
 The values of these properties are the same as the equivalent for the frontend.
 
 ## Deploy
-Before deploying we need to install all the libraries necessary for the tool to run properly. Open your terminal and.
+Before deploying we need to install all the libraries necessary for the tool to run properly. Open your terminal and:
 
 * navigate to `[PROJECT_ROOT]/functions`
 * execute `npm install`
