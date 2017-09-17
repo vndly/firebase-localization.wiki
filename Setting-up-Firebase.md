@@ -2,7 +2,7 @@ Login into your [Firebase console](https://console.firebase.google.com). You can
 
 ![](https://i.imgur.com/rHyns4L.png)
 
-After logging in, you should see this screen:
+After logging in, you should see the overview screen:
 
 ![](https://i.imgur.com/bFLSKZO.png)
 
