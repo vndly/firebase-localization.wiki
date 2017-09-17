@@ -14,7 +14,7 @@ Next, on the left navigation bar, click on **Database** to open the database edi
 
 ![](https://i.imgur.com/56UVI5o.png)
 
-On the root of the database, click on the **+** button:
+On the root of the database, click on the `+` button:
 
 ![](https://i.imgur.com/l3EGy2M.png)
 
