@@ -19,6 +19,7 @@ To download a localization file in a particular format for a specific language.
 Languages are described using:
 
 * Two letter code using [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) to represent the language
+and
 * Two letter code using [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1) to represent the region
 
 For example:
