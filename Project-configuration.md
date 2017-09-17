@@ -4,9 +4,11 @@ Checkout the project source code from:
 
 Then, open a terminal and go to the folder where yo checked out the project. Login into Firebase running the following command: `firebase login`
 
-For the following steps, we will use the **Project ID** obtained from the previous chapter. We will refer to ti as: `<PROJECT_ID>`
+For the following steps, we will use the **Project ID** obtained from the previous chapter. We will refer to it as: `<PROJECT_ID>`
 
-### General
+### Configuration files
+
+#### General
 Create the file `.firebaserc` in the root of the project with the following format:
 
 ```json
@@ -17,7 +19,7 @@ Create the file `.firebaserc` in the root of the project with the following form
 }
 ```
 
-### Frontend
+#### Frontend
 Create the file `public/js/common/config.js` with the following format:
 
 ```javascript
@@ -31,7 +33,7 @@ const FIREBASE_CONFIG = {
 }
 ```
 
-### Backend
+#### Backend
 Create the file `functions/config.js` with the following format:
 
 ```javascript
