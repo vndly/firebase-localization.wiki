@@ -65,4 +65,4 @@ Now you can deploy the project by just running: `firebase deploy`
 
 This operation can take several minutes the first time your run it.
 
-The tool is now accessible on: `https://<PROJECT_ID>.firebaseapp.com`
+Once the deployment is done, the tool will be available on: `https://<PROJECT_ID>.firebaseapp.com`
