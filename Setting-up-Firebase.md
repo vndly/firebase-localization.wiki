@@ -6,6 +6,10 @@ After logging in, you should see the overview screen:
 
 ![](https://i.imgur.com/bFLSKZO.png)
 
+On the top-right corner, next to "Overview", there is a cog icon, click on it to open the project settings.
+
+![](https://i.imgur.com/5colOKj.png)
+
 2. Checkout the project source code: `git@github.com:mauriciotogneri/firebase-localization.git`
 2. Login into Firebase: `firebase login`
 
