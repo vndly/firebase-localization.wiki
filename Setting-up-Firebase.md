@@ -1,5 +1,3 @@
-To setup your Firebase project, follow these steps:
-
 Login into your [Firebase console](https://console.firebase.google.com). You can create a new project our use an existing one.
 
 ![](https://i.imgur.com/rHyns4L.png)
