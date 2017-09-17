@@ -28,15 +28,15 @@ To download a localization file in a particular format for a specific language.
 * `token`: the API token
 
 ### Backup
-Used to perform a backup of the full database. The file will be stored in the **Cloud Storage for Firebase**. The name of the file will be a string representing the given date in the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format according to universal time.
+Used to perform a backup of the full database. The file will be stored in the **Cloud Storage for Firebase**.
 
 `POST /api/backup?token=[xxx]`
 
 * `token`: the API token
 
-You can access the backups from the **Firebase** web console under the tab **Storage**:
+You can access the backups from the **Firebase** web console under the tab **Storage**. The files will be stored under the folder **backup**. The name of the file will be a string representing the given date in the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format according to universal time.
 
-![](https://i.imgur.com/OxiphF4.png)
+![](https://i.imgur.com/Vm3sKVv.png)
 
 ## Parameters
 
