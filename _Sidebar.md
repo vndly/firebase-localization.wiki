@@ -2,3 +2,4 @@
 * [**Demo**](https://github.com/mauriciotogneri/firebase-localization/wiki/Demo)
 * [**Installation**](https://github.com/mauriciotogneri/firebase-localization/wiki/Installation)
    * [Requisites](https://github.com/mauriciotogneri/firebase-localization/wiki/Requisites)
+   * [Setting up Firebase](https://github.com/mauriciotogneri/firebase-localization/wiki/Setting-up-Firebase)
