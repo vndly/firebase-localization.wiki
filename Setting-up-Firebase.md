@@ -20,6 +20,9 @@ On the root of the database, click on the **+** button:
 
 Then add the following child as describe in the following image:
 
+![](https://i.imgur.com/UMDGdP7.png)
+
+Replace the value `xxx` with the value that you want to give to the token. You can generate a random token [here](https://www.uuidgenerator.net).
 
 
 * Checkout the project source code: `git@github.com:mauriciotogneri/firebase-localization.git`
