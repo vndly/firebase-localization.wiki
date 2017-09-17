@@ -45,10 +45,14 @@ module.exports = {
 }
 ```
 
+The values of these properties are the same as the equivalent for the frontend.
+
 ## Deploy
-Run: `npm install`
+Before deploying we need to install all the libraries necessary for the tool to run properly:
 
+* In your terminal, navigate to `[PROJECT_ROOT]/functions`
+* Execute `npm install`
 
-Deploy: `firebase deploy`
+Now you can deploy the project by just running: `firebase deploy`
 
 The tool is now accessible on: `https://<PROJECT_ID>.firebaseapp.com`
