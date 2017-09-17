@@ -5,7 +5,7 @@
 ##### Translations
 * can be empty
 
-Translation parameters
+##### Translation parameters
 Parameters inside of translations can be declared as `{{FORMAT}}`. For example:
 * `You have {{d}} emails`
 * `Welcome, {{s}}!`
