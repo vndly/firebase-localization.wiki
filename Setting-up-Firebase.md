@@ -2,6 +2,10 @@ Login into your [Firebase console](https://console.firebase.google.com). You can
 
 ![](https://i.imgur.com/rHyns4L.png)
 
+After logging in, you should see these screen:
+
+![](https://i.imgur.com/bFLSKZO.png)
+
 2. Checkout the project source code: `git@github.com:mauriciotogneri/firebase-localization.git`
 2. Login into Firebase: `firebase login`
 
