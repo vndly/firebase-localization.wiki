@@ -53,7 +53,7 @@ module.exports = {
 }
 ```
 
-The values of these properties are the same as the equivalent for the frontend.
+The values of these properties are the same as the equivalent of the frontend.
 
 ## Deploy
 Before deploying we need to install all the libraries necessary for the tool to run properly. Open your terminal and:
