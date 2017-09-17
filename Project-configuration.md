@@ -2,10 +2,7 @@ Checkout the project source code from:
 
 `git@github.com:mauriciotogneri/firebase-localization.git`
 
-
-* Login into Firebase: `firebase login`
-* Deploy: `firebase deploy`
-
+Then, open a terminal and go to the folder where yo checked out the project. Login into Firebase running the following command: `firebase login`
 
 For the following steps, we will use the **Project ID** obtained from the previous chapter. We will refer to ti as: `<PROJECT_ID>`
 
@@ -43,5 +40,8 @@ module.exports = {
 	storageBucket: ''
 }
 ```
+
+Deploy: `firebase deploy`
+
 
 The tool is now accessible on: `https://<PROJECT_ID>.firebaseapp.com`
