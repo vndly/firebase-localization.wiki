@@ -21,6 +21,12 @@ Select the Sign-in provider called **Email/Password**, enable it and save:
 
 ![](https://i.imgur.com/IZx5KP1.png)
 
+Go back to the tab **USERS** and click on **ADD USER**:
+
+![](https://i.imgur.com/fqncF1j.png)
+
+You can add, disable and delete users at any time.
+
 ## Database
 Next, on the left navigation bar, click on **Database** to open the database editor:
 
