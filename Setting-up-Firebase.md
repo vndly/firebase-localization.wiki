@@ -17,6 +17,10 @@ In order to activate users for the tool, click on the menu **Authentication** on
 
 ![](https://i.imgur.com/l7tmWWk.png)
 
+Select the Sign-in provider called **Email/Password**, enable it and save:
+
+![](https://i.imgur.com/IZx5KP1.png)
+
 ## Database
 Next, on the left navigation bar, click on **Database** to open the database editor:
 
