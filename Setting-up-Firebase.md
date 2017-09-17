@@ -22,6 +22,9 @@ Then add the following child as describe in the next image. Replace the value `x
 
 ![](https://i.imgur.com/UMDGdP7.png)
 
+Click **ADD** to save the token in the database.
+
+![](https://i.imgur.com/zRoozoS.png)
 
 * Checkout the project source code: `git@github.com:mauriciotogneri/firebase-localization.git`
 * Login into Firebase: `firebase login`
