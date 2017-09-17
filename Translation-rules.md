@@ -4,6 +4,7 @@
 
 ##### Translations
 * can be empty
+* can be marked as validated
 
 ##### Translation parameters
 Parameters inside of translations can be declared as `{{FORMAT}}`. For example:
