@@ -16,4 +16,4 @@ Formats available:
 * d
 * f
 * x
-etc: 
+* etc.
