@@ -25,3 +25,5 @@ Then add the following child as describe in the next image. Replace the value `x
 Click **ADD** to save the token in the database.
 
 ![](https://i.imgur.com/zRoozoS.png)
+
+Next chapter: [Project configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Project-configuration)
