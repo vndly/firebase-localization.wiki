@@ -1,8 +1,8 @@
 The backend exposes some end points in order to perform operations outside of the web tool:
 
-* [Import]()
-* [Export]()
-* [Backup]()
+* [Import](https://github.com/mauriciotogneri/firebase-localization/wiki/API#import)
+* [Export](https://github.com/mauriciotogneri/firebase-localization/wiki/API#export)
+* [Backup](https://github.com/mauriciotogneri/firebase-localization/wiki/API#backup)
 
 All the end points require the **API token** as a query parameter.
 The base URL for all end points is: `https://<PROJECT_ID>.firebaseapp.com`
