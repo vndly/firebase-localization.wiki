@@ -63,4 +63,6 @@ Before deploying we need to install all the libraries necessary for the tool to 
 
 Now you can deploy the project by just running: `firebase deploy`
 
+This operation can take several minutes the first time your run it.
+
 The tool is now accessible on: `https://<PROJECT_ID>.firebaseapp.com`
