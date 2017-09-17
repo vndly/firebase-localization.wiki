@@ -27,7 +27,16 @@ To download a localization file in a particular format for a specific language.
 `format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
 `token`: the API token
 
-#### Languages
+### Backup
+Used to perform a backup of the full database. The file will be stored in the **Cloud Storage for Firebase**. The name of the file will be a string representing the given date in the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format according to universal time.
+
+`/api/backup?token=[xxx]`
+
+`token`: the API token
+
+## Parameters
+
+##### Languages
 Languages are described using:
 
 * Two letter code using [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) to represent the language
@@ -38,16 +47,11 @@ For example:
 * `es_ES`: Spanish, Spain
 * `fr_CA`: French, Canada
 
-#### Formats
+##### Formats
 * `android` ([docs](https://developer.android.com/guide/topics/resources/string-resource.html))
 * `ios` ([docs](https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/MaintaingYourOwnStringsFiles/MaintaingYourOwnStringsFiles.html))
 * `xliff` 1.2 ([docs](https://en.wikipedia.org/wiki/XLIFF))
 * `json`
 * `yaml`
 
-### Backup
-Used to perform a backup of the full database. The file will be stored in the **Cloud Storage for Firebase**. The name of the file will be a string representing the given date in the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format according to universal time.
-
-`/api/backup?token=[xxx]`
-
-`token`: the API token
+##### API token
