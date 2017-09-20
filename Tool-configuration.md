@@ -1,5 +1,5 @@
 ## Project checkout
-Checkout the project source code from:
+Checkout the project source:
 
 `https://github.com/mauriciotogneri/firebase-localization.git`
 
