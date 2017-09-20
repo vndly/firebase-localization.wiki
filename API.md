@@ -54,9 +54,9 @@ For example:
 * `fr_CA`: French, Canada
 
 ##### Formats
-* `android` ([docs](https://developer.android.com/guide/topics/resources/string-resource.html))
-* `ios` ([docs](https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/MaintaingYourOwnStringsFiles/MaintaingYourOwnStringsFiles.html))
-* `xliff` 1.2 ([docs](https://en.wikipedia.org/wiki/XLIFF))
+* `android` ([doc](https://developer.android.com/guide/topics/resources/string-resource.html))
+* `ios` ([doc](https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/MaintaingYourOwnStringsFiles/MaintaingYourOwnStringsFiles.html))
+* `xliff` 1.2 ([doc](https://en.wikipedia.org/wiki/XLIFF))
 * `json`
 * `yaml`
 
