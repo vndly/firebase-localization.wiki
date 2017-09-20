@@ -12,9 +12,13 @@ For the next step you will need two values available in the **Firebase** web con
 
 ![](https://i.imgur.com/0LVbSPk.png)
 
-You will see a dialog with some *Javascript* code. You will need to copy the values for `apiKey` and `projectId`.
+You will see a dialog with some **Javascript** code. You will need to copy the values for `apiKey` and `projectId`.
 
 ![](https://i.imgur.com/7siJe5n.png)
+
+Then you will have to run the setup script located in the root of the project: `node setup.js`
+
+The script will ask you for values of `apiKey` and `projectId`.
 
 ## Deploy
 Before deploying we need to install all the libraries necessary for the tool to run properly. Open a terminal and:
