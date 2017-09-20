@@ -1,5 +1,5 @@
 In order to install **Firebase Localization** just follow these steps:
 
-* [Requisites](https://github.com/mauriciotogneri/firebase-localization/wiki/Requisites)
+* [Requirements](https://github.com/mauriciotogneri/firebase-localization/wiki/Requirements)
 * [Setting up Firebase](https://github.com/mauriciotogneri/firebase-localization/wiki/Setting-up-Firebase)
-* [Project configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Project-configuration)
+* [Tool configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Tool-configuration)
