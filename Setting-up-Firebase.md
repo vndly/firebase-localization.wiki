@@ -40,7 +40,11 @@ On the root of the database, click on the `+` button:
 
 ![](https://i.imgur.com/l3EGy2M.png)
 
-Then add the following child as describe in the next image. Replace the value `xxx` with the value that you want to give to the token. You can generate a random token [here](https://www.uuidgenerator.net).
+Then add a child with the following values:
+* **name**: `api`
+* **value**: `{"token": "YOUR_TOKEN"}`
+
+The token must be a non empty string and doesn't need to have any particular format. You can generate a random token [here](https://www.uuidgenerator.net).
 
 ![](https://i.imgur.com/UMDGdP7.png)
 
