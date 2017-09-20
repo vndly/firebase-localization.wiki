@@ -42,7 +42,7 @@ You can activate a cron job that calls this end point periodically in order to c
 
 ## Parameters
 
-##### Languages
+#### Languages
 Languages are described using:
 
 * Two letter code using [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) to represent the language
@@ -53,14 +53,14 @@ For example:
 * `es_ES`: Spanish, Spain
 * `fr_CA`: French, Canada
 
-##### Formats
+#### Formats
 * `android` ([doc](https://developer.android.com/guide/topics/resources/string-resource.html))
 * `ios` ([doc](https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/MaintaingYourOwnStringsFiles/MaintaingYourOwnStringsFiles.html))
 * `xliff` 1.2 ([doc](https://en.wikipedia.org/wiki/XLIFF))
 * `json`
 * `yaml`
 
-##### API token
+#### API token
 The API token can be found on any of these two places:
 * The profile dialog in the **Overview** screen on the web tool
 * Directly in the database in: `/api/token`
