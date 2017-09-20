@@ -31,3 +31,5 @@ Now you can deploy the tool running: `firebase deploy`
 This operation can take several minutes the first time your run it.
 
 Once the deployment is done, the tool will be available on: `https://<PROJECT_ID>.firebaseapp.com`
+
+Next chapter: [Tutorial](https://github.com/mauriciotogneri/firebase-localization/wiki/Tutorial)
