@@ -8,7 +8,7 @@ All the end points require the **API token** as a query parameter.
 The base URL for all end points is: `https://<PROJECT_ID>.firebaseapp.com`
 
 ### Import
-To upload content from a local file. Usually used to populate the database for the first time.
+Upload content from a local file, usually used to populate the database for the first time.
 
 `PUT /api/import/{language}/{format}?replace=[true|false]&token=[xxx]`
 
