@@ -1,4 +1,4 @@
-##### [**Home**](https://github.com/mauriciotogneri/firebase-localization/wiki)
+[Home](https://github.com/mauriciotogneri/firebase-localization/wiki)
 * [Demo](https://github.com/mauriciotogneri/firebase-localization/wiki/Demo)
 * [Installation](https://github.com/mauriciotogneri/firebase-localization/wiki/Installation)
    * [Requirements](https://github.com/mauriciotogneri/firebase-localization/wiki/Requirements)
