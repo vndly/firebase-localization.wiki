@@ -7,6 +7,6 @@ Although the tool is specially design for mobile and web projects, you can use i
 * [Installation](https://github.com/mauriciotogneri/firebase-localization/wiki/Installation)
    * [Requirements](https://github.com/mauriciotogneri/firebase-localization/wiki/Requirements)
    * [Setting up Firebase](https://github.com/mauriciotogneri/firebase-localization/wiki/Setting-up-Firebase)
-   * [Tool configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Project-configuration)
+   * [Tool configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Tool-configuration)
 * [Translation rules](https://github.com/mauriciotogneri/firebase-localization/wiki/Translation-rules)
 * [API](https://github.com/mauriciotogneri/firebase-localization/wiki/API)
