@@ -63,4 +63,4 @@ For example:
 #### API token
 The API token can be found on any of these two places:
 * The profile dialog in the **Overview** screen on the web tool
-* Directly in the database in: `/api/token`
+* Directly in the database in the path: `/api/token`
