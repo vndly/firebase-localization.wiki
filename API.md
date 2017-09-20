@@ -16,10 +16,10 @@ Upload content from a local file, usually used to populate the database for the 
 * `format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
 * `token`: the [API token](https://github.com/mauriciotogneri/firebase-localization/wiki/API#api-token)
 * `replace`: **true** to override the existing translations in the database, **false** otherwise (optional, default: **false**)
-* The body of the request must contain the content of the file to be uploaded.
+* The body of the request must contain the content of the file to be uploaded
 
 ### Export
-To download a localization file in a particular format for a specific language.
+Download a localization file in a particular format for a specific language.
 
 `GET /api/export/{language}/{format}?token=[xxx]`
 
@@ -28,7 +28,7 @@ To download a localization file in a particular format for a specific language.
 * `token`: the [API token](https://github.com/mauriciotogneri/firebase-localization/wiki/API#api-token)
 
 ### Backup
-Used to perform a backup of the full database. The file will be stored in the **Cloud Storage for Firebase**.
+Create a backup of the entire database. The file will be stored in the **Cloud Storage for Firebase**.
 
 `POST /api/backup?token=[xxx]`
 
