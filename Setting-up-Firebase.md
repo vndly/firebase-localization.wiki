@@ -28,7 +28,11 @@ Go back to the tab **USERS** and click on **ADD USER**:
 You can add, disable and delete users at any time.
 
 ## Database
-Next, on the left navigation bar, click on **Database** to open the database editor:
+The database doesn't need any initialization for the tool to work properly. However, if you want to use the public API you need to setup the **API token** in the database.
+
+If you don't want to setup the token now, you can continue to the next chapter: [Tool configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Tool-configuration).
+
+If you wan to define the token now, on the left navigation bar on the **Firebase** web console, click on **Database** to open the database editor:
 
 ![](https://i.imgur.com/56UVI5o.png)
 
