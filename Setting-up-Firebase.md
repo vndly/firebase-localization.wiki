@@ -3,15 +3,6 @@ Login into your [Firebase console](https://console.firebase.google.com). You can
 
 ![](https://i.imgur.com/rHyns4L.png)
 
-## Project ID
-After logging in, you should see the overview screen:
-
-![](https://i.imgur.com/bFLSKZO.png)
-
-On the top-right corner, next to **Overview**, there is a cog icon, click on it to open the project settings. Under the tab **GENERAL** you will find the **Project ID**. Copy this value since we are going to need it in future steps.
-
-![](https://i.imgur.com/5colOKj.png)
-
 ## Authentication
 In order to activate users for the tool, click on the menu **Authentication** on the left navigation bar and then select the tab **SIGN-IN METHOD**:
 
