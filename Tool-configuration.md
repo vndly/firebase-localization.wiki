@@ -12,7 +12,7 @@ For the next step you will need two values available in the **Firebase** web con
 
 ![](https://i.imgur.com/0LVbSPk.png)
 
-You will see a dialog with some **Javascript** code. You will need to copy the values for `apiKey` and `projectId`.
+You will see a dialog with some **Javascript** code. Copy the values of `apiKey` and `projectId`.
 
 ![](https://i.imgur.com/7siJe5n.png)
 
