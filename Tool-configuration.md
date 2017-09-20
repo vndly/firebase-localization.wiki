@@ -7,8 +7,6 @@ Then, open a terminal and go to the folder where you checked out the project. Lo
 
 You need to login with the same Google account that you used to create **Firebase** project.
 
-For the following steps, we will use the **Project ID** obtained from the previous chapter. We will refer to it as: `<PROJECT_ID>`
-
 ## Configuration files
 The next step involves creating **3** files that contains some configuration parameters needed for the tool to connect to your specific **Firebase** instance.
 
