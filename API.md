@@ -10,7 +10,7 @@ The base URL for all end points is: `https://<PROJECT_ID>.firebaseapp.com`
 ### Import
 To upload content from a local file. Usually used to populate the database for the first time.
 
-`PUT` `/api/import/{language}/{format}?replace=[true|false]&token=[xxx]`
+`PUT /api/import/{language}/{format}?replace=[true|false]&token=[xxx]`
 
 * `language`: the [language code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#languages)
 * `format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
