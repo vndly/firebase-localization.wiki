@@ -3,7 +3,7 @@
 #### Table of contents
 * [Demo](https://github.com/mauriciotogneri/firebase-localization/wiki/Demo)
 * [Installation](https://github.com/mauriciotogneri/firebase-localization/wiki/Installation)
-   * [Requisites](https://github.com/mauriciotogneri/firebase-localization/wiki/Requisites)
+   * [Requirements](https://github.com/mauriciotogneri/firebase-localization/wiki/Requisites)
    * [Setting up Firebase](https://github.com/mauriciotogneri/firebase-localization/wiki/Setting-up-Firebase)
    * [Project configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Project-configuration)
 * [Translation rules](https://github.com/mauriciotogneri/firebase-localization/wiki/Translation-rules)
