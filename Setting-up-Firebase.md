@@ -44,4 +44,4 @@ Click **ADD** to save the token in the database.
 
 ![](https://i.imgur.com/zRoozoS.png)
 
-Next chapter: [Project configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Project-configuration)
+Next chapter: [Tool configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Tool-configuration)
