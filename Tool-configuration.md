@@ -7,53 +7,14 @@ Then, open a terminal and go to the folder where you checked out the project. Lo
 
 You need to login with the same Google account that you used to create **Firebase** project.
 
-## Configuration files
-The next step involves creating **3** files that contains some configuration parameters needed for the tool to connect to your specific **Firebase** instance.
-
-#### General
-Create the file `.firebaserc` at the root of the project with the following format:
-
-```json
-{
-	"projects": {
-		"default": "<PROJECT_ID>"
-	}
-}
-```
-
-#### Frontend
-Create the file `public/js/common/config.js` with the following format:
-
-```javascript
-const FIREBASE_CONFIG = {
-	apiKey: '',
-	authDomain: '',
-	databaseURL: '',
-	projectId: '',
-	storageBucket: '',
-	messagingSenderId: ''
-}
-```
-
-You can get the configuration value in your **Firebase** web console. From the **Overview**, click on *Add Firebase to your web app*:
+## Configuration
+For the next step you will need two values available in the **Firebase** web console. Click on **Overview**, and then on *Add Firebase to your web app*:
 
 ![](https://i.imgur.com/0LVbSPk.png)
 
-You will see a dialog with some *Javascript* code but **you only have to copy the content of the object**:
+You will see a dialog with some *Javascript* code. You will need to copy the values for `apiKey` and `projectId`.
 
-![](https://i.imgur.com/K4gBRHo.png)
-
-#### Backend
-Create the file `functions/config.js` with the following format:
-
-```javascript
-module.exports = {
-	databaseURL: '',
-	storageBucket: ''
-}
-```
-
-The values of these properties are the same as the equivalent of the frontend.
+![](https://i.imgur.com/7siJe5n.png)
 
 ## Deploy
 Before deploying we need to install all the libraries necessary for the tool to run properly. Open a terminal and:
