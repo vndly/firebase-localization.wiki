@@ -17,3 +17,5 @@ Formats available:
 * f
 * x
 * etc.
+
+Next chapter: [API](https://github.com/mauriciotogneri/firebase-localization/wiki/API)
