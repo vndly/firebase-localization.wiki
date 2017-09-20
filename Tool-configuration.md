@@ -61,7 +61,7 @@ Before deploying we need to install all the libraries necessary for the tool to 
 * navigate to `[PROJECT_ROOT]/functions`
 * execute `npm install`
 
-Now you can deploy the tool by just running: `firebase deploy`
+Now you can deploy the tool running: `firebase deploy`
 
 This operation can take several minutes the first time your run it.
 
