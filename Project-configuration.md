@@ -1,7 +1,7 @@
 ## Project checkout
 Checkout the project source code from:
 
-`git@github.com:mauriciotogneri/firebase-localization.git`
+`https://github.com/mauriciotogneri/firebase-localization.git`
 
 Then, open a terminal and go to the folder where you checked out the project. Login into **Firebase** running the following command: `firebase login`
 
