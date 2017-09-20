@@ -14,7 +14,7 @@ Upload content from a local file, usually used to populate the database for the 
 
 * `language`: the [language code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#languages)
 * `format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
-* `replace`: true to override the existing translations in the database, false otherwise
+* `replace`: **true** to override the existing translations in the database, **false** otherwise
 * `token`: the API token
 * The body of the request must contain the content of the file to be uploaded.
 
