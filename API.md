@@ -27,7 +27,7 @@ Download a localization file in a particular format for a specific language.
 * `format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
 * `token`: the [API token](https://github.com/mauriciotogneri/firebase-localization/wiki/API#api-token)
 
-This end point is very useful for developers who want to pull the latest version of the translations. There is sample script called `download.sh` located in the root of the project. The script is configured to download the localization files for Android in 4 languages. You can modify the script according to your needs.
+This end point is very useful for developers who want to pull the latest version of the translations. There is a sample script called `download.sh` located in the root of the project. The script is configured to download the localization files for Android in 4 languages. You can modify the script according to your needs.
 
 ### Backup
 Create a backup of the entire database. The file will be stored in the **Cloud Storage for Firebase**.
