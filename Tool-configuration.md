@@ -5,6 +5,8 @@ Checkout the project source code from:
 
 Then, open a terminal and go to the folder where you checked out the project. Login into **Firebase** running the following command: `firebase login`
 
+You need to login with the same Google account that you used to create **Firebase** project.
+
 For the following steps, we will use the **Project ID** obtained from the previous chapter. We will refer to it as: `<PROJECT_ID>`
 
 ## Configuration files
