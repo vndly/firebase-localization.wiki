@@ -16,7 +16,7 @@ You will see a dialog with some **Javascript** code. Copy the values of `apiKey`
 
 ![](https://i.imgur.com/7siJe5n.png)
 
-Then you will have to run the setup script located in the root of the project: `node setup.js`
+Then run the setup script located in the root of the project: `node setup.js`
 
 The script will ask you for values of `apiKey` and `projectId`.
 
