@@ -18,7 +18,7 @@ You will see a dialog with some **Javascript** code. Copy the values of `apiKey`
 
 Then run the setup script located in the root of the project: `node setup.js`
 
-The script will ask you for values of `apiKey` and `projectId`.
+The script will ask you for values of `apiKey` and `projectId` and generate some configuration files so you don't have to do it manually.
 
 ## Deploy
 Before deploying we need to install all the libraries necessary for the tool to run properly. Open a terminal and:
