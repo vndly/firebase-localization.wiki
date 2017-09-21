@@ -19,7 +19,7 @@ Go back to the tab **USERS** and click on **ADD USER**:
 You can add, disable and delete users at any time.
 
 ## Database
-The database doesn't need any initialization for the tool to work properly. However, if you want to use the public API you need to setup the **API token** in the database.
+The database doesn't need any initialization for the tool to work properly. However, if you want to use the public [API](https://github.com/mauriciotogneri/firebase-localization/wiki/API) you need to setup the **API token** in the database.
 
 If you don't want to setup the token now, you can continue to the next chapter: [Tool configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Tool-configuration).
 
