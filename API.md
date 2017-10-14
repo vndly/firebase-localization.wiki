@@ -62,6 +62,16 @@ For example:
 * `json`
 * `yaml`
 
+##### Future formats to be supported
+* JSON nested
+* yaml nested
+* INI
+* Properties
+* PHP array
+* Angular translate
+* Gettext po
+* Twine
+
 #### API token
 The API token can be found on any of these two places:
 * The profile dialog in the **Overview** screen on the web tool
