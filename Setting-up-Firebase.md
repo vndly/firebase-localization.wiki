@@ -14,7 +14,7 @@ Select the Sign-in provider called **Email/Password**, enable it and save:
 
 Go back to the tab **USERS** and click on **ADD USER**:
 
-![](https://i.imgur.com/fqncF1j.png)
+![](https://i.imgur.com/Fz8tiMU.png)
 
 You can add, disable and delete users at any time.
 
