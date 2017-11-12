@@ -25,7 +25,7 @@ If you don't want to setup the token now, you can continue to the next chapter: 
 
 If you wan to define the token now, on the left navigation bar on the **Firebase** web console, click on **Database** and choose the **Real Database** option to open the database editor:
 
-![](https://i.imgur.com/56UVI5o.png)
+![](https://i.imgur.com/fkcci5a.png)
 
 On the root of the database, click on the `+` button:
 
