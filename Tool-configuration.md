@@ -8,7 +8,7 @@ Then, open a terminal and go to the folder where you checked out the project. Lo
 You need to login with the same Google account that you used to create **Firebase** project.
 
 ## Configuration
-For the next step you will need two values available in the **Firebase** web console. Click on **Overview**, and then on *Add Firebase to your web app*:
+For the next step you will need two values available in the **Firebase** web console. Click on **Overview**, and then on `*Add Firebase to your web app*`:
 
 ![](https://i.imgur.com/LR6QNzR.png)
 
