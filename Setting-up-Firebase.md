@@ -37,7 +37,7 @@ Then add a child with the following values:
 
 The token must be a non empty string and doesn't need to have any particular format. You can generate a random token [here](https://www.uuidgenerator.net).
 
-![](https://i.imgur.com/UMDGdP7.png)
+![](https://i.imgur.com/K0g5Op9.png)
 
 Click **ADD** to save the token in the database.
 
