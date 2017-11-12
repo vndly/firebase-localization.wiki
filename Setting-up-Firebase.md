@@ -29,7 +29,7 @@ If you wan to define the token now, on the left navigation bar on the **Firebase
 
 On the root of the database, click on the `+` button:
 
-![](https://i.imgur.com/l3EGy2M.png)
+![](https://i.imgur.com/yyuHLDN.png)
 
 Then add a child with the following values:
 * **name**: `api`
