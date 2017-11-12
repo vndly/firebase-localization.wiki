@@ -14,7 +14,7 @@ For the next step you will need two values available in the **Firebase** web con
 
 You will see a dialog with some **Javascript** code. Copy the values of `apiKey` and `projectId`.
 
-![](https://i.imgur.com/7siJe5n.png)
+![](https://i.imgur.com/AKEeSlO.png)
 
 Then run the setup script located in the root of the project: `node setup.js`
 
