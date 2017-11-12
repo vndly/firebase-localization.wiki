@@ -41,6 +41,6 @@ The token must be a non empty string and doesn't need to have any particular for
 
 Click **ADD** to save the token in the database.
 
-![](https://i.imgur.com/zRoozoS.png)
+![](https://i.imgur.com/Lo4KNWs.png)
 
 Next chapter: [Tool configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Tool-configuration)
