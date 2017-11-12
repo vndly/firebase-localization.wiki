@@ -6,7 +6,7 @@ Login into your [Firebase console](https://console.firebase.google.com). You can
 ## Authentication
 In order to activate users for the tool, click on the menu **Authentication** on the left navigation bar and then select the tab **SIGN-IN METHOD**:
 
-![](https://i.imgur.com/kWxCi7C.png)
+![](https://i.imgur.com/V2TR0zE.png)
 
 Select the Sign-in provider called **Email/Password**, enable it and save:
 
