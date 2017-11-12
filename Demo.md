@@ -1,4 +1,4 @@
-If you want to try the online demo click [here](https://app-localization-2f645.firebaseapp.com).
+If you want to try the online demo click [here](https://demolocalization.firebaseapp.com).
 
 * User: `demo@email.com`
 * Password: `demouser`
