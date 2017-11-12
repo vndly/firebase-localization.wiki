@@ -1,7 +1,7 @@
 ## Firebase account
 Login into your [Firebase console](https://console.firebase.google.com). You can create a new project our use an existing one.
 
-![](https://i.imgur.com/yRHhOfv.png)
+![](https://i.imgur.com/rShwJFT.png)
 
 ## Authentication
 In order to activate users for the tool, click on the menu **Authentication** on the left navigation bar and then select the tab **SIGN-IN METHOD**:
