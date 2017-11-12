@@ -10,7 +10,7 @@ In order to activate users for the tool, click on the menu **Authentication** on
 
 Select the Sign-in provider called **Email/Password**, enable it and save:
 
-![](https://i.imgur.com/IZx5KP1.png)
+![](https://i.imgur.com/wAFJzg6.png)
 
 Go back to the tab **USERS** and click on **ADD USER**:
 
