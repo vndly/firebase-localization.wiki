@@ -10,7 +10,7 @@ You need to login with the same Google account that you used to create **Firebas
 ## Configuration
 For the next step you will need two values available in the **Firebase** web console. Click on **Overview**, and then on *Add Firebase to your web app*:
 
-![](https://i.imgur.com/0LVbSPk.png)
+![](https://i.imgur.com/LR6QNzR.png)
 
 You will see a dialog with some **Javascript** code. Copy the values of `apiKey` and `projectId`.
 
