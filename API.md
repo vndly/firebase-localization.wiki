@@ -56,20 +56,20 @@ For example:
 * `fr_CA`: French, Canada
 
 #### Formats
-* `android` ([doc](https://developer.android.com/guide/topics/resources/string-resource.html))
-* `ios` ([doc](https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/MaintaingYourOwnStringsFiles/MaintaingYourOwnStringsFiles.html))
-* `xliff` 1.2 ([doc](https://en.wikipedia.org/wiki/XLIFF))
-* `json`
-* `yaml`
+* Android ([doc](https://developer.android.com/guide/topics/resources/string-resource.html))
+* iOS ([doc](https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/MaintaingYourOwnStringsFiles/MaintaingYourOwnStringsFiles.html))
+* XLIFF 1.2 ([doc](https://en.wikipedia.org/wiki/XLIFF))
+* JSON (plain)
+* YAML (plain)
 
 ##### Future formats to be supported
-* JSON nested
-* yaml nested
+* JSON (nested)
+* YAML (nested)
 * INI
 * Properties
 * PHP array
 * Angular translate
-* Gettext po
+* Gettext
 * Twine
 
 #### API token
