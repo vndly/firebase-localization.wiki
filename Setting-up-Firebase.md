@@ -23,7 +23,7 @@ The database doesn't need any initialization for the tool to work properly. Howe
 
 If you don't want to setup the token now, you can continue to the next chapter: [Tool configuration](https://github.com/mauriciotogneri/firebase-localization/wiki/Tool-configuration).
 
-If you wan to define the token now, on the left navigation bar on the **Firebase** web console, click on **Database** to open the database editor:
+If you wan to define the token now, on the left navigation bar on the **Firebase** web console, click on **Database** and choose the **Real Database** option to open the database editor:
 
 ![](https://i.imgur.com/56UVI5o.png)
 
