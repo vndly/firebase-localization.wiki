@@ -26,7 +26,7 @@ Download a localization file in a particular format for a specific language.
 * `language`: the [language code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#languages)
 * `format`: the [format code](https://github.com/mauriciotogneri/firebase-localization/wiki/API#formats)
 * `token`: the [API token](https://github.com/mauriciotogneri/firebase-localization/wiki/API#api-token)
-* `tags`: a comma separated list of tags to filter the keys to be downloaded (optional)
+* `tags`: a comma separated list of tags to filter the translations to be downloaded (optional)
 
 This end point is very useful for developers who want to pull the latest version of the translations. There is a sample script called `download.sh` located in the root of the project. The script is configured to download the localization files for Android in 4 languages. You can modify the script according to your needs.
 
